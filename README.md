@@ -19,7 +19,7 @@ Costo: 0. Dominio: el que ya tenga el cliente, o uno nuevo.
 3. Menú/servicios y precios.
 4. Dirección, horarios y el número de WhatsApp: hoy es un placeholder (`5493515550000`) en 4 links `wa.me` y en el `tel:`.
 5. Instagram, mapa (`maps.google.com/?q=...`) y el JSON-LD del final (nombre, dirección, horarios).
-6. El pie: "Sitio de ejemplo · diseño y desarrollo heladeradragon.com.ar" se saca cuando es un cliente real.
+6. El pie: la línea "Sitio de ejemplo" se saca cuando es un cliente real.
 
 ## Notas
 - Respeta la grilla de 8 px, escala 12/14/16/20 + display, y tiene modo claro/oscuro por tokens.
